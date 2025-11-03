@@ -1,0 +1,6 @@
+<component name="ArtifactManager">
+  <artifact type="exploded-war" name="healthmonitor">
+    <output-path>$PROJECT_DIR$/out/artifacts/healthmonitor</output-path>
+    <root id="root" />
+  </artifact>
+</component>
